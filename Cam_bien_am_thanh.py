@@ -6,7 +6,7 @@ led = LED(18)
 while True:
 	distance = sensor.distance * 100
 	print("distance : ", distance)
-	if distance < 50:
+	if distance < 80:
 		led.on()
 	else:
 		led.off()
