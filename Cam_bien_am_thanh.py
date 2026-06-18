@@ -8,6 +8,10 @@ while True:
 	print("distance : ", distance)
 	if distance < 50:
 		led.on()
+		sleep(1)
+		led.off()
+		sleep(1)
+		led.on()
 	else:
 		led.off()
 	time.sleep(0.5)
